@@ -1,0 +1,15 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+
+# PyCharm project-specific settings
+.idea/misc.xml
+.idea/modules.xml
+.idea/profile_settings.xml
+.idea/vcs.xml
+
+# PyCharm
+.idea/
+*.iml
